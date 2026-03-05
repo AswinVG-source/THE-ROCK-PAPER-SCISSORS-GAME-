@@ -1,0 +1,181 @@
+        <!DOCTYPE html>
+        <html>
+            <title>
+                Hello world
+            </title>
+            <body>
+
+                <p> The  Rock paper scissors game </p>
+
+                <button onclick="
+
+                    let computerNumber = Math.random();
+                    let computerChoice = '';
+                    let result ='';
+  
+
+                    if (computerNumber >= 0 &&  computerNumber < 1/3 ) {
+
+                        computerChoice='Rock';
+
+                    }
+                    else if (computerNumber >= 1/3 &&  computerNumber < 2/3 ) {
+
+                        computerChoice='Paper';
+
+                    }
+                    else if (computerNumber >= 2/3 &&  computerNumber < 1 ) {
+
+                        computerChoice='scissors';
+
+                    }
+
+                    if(computerChoice=== 'Rock'){
+                        result='It is a Tie ';
+                        Ties++
+                    }
+                    else if(computerChoice=== 'Paper'){
+                        result='You Loose';
+                        Loose++;
+                    }
+                    else if(computerChoice=== 'scissors'){
+                        result='YOU WIN !';
+                        Wins++;
+                    }
+
+                    thescorecard();
+                    alert(`You chose rock .The computer chose ${computerChoice}.${result} `)
+                " >
+
+                    Rock
+
+                </button>
+
+                <button onclick="
+
+                    let computerNumber = Math.random();
+                    let computerChoice = '';
+                    let result ='';
+                
+
+                    if (computerNumber >= 0 &&  computerNumber < 1/3 ) {
+
+                        computerChoice='Rock';
+
+                    }
+                    else if (computerNumber >= 1/3 &&  computerNumber < 2/3 ) {
+
+                        computerChoice='Paper';
+
+                    }
+                    else if (computerNumber >= 2/3 &&  computerNumber < 1 ) {
+
+                        computerChoice='scissors';
+
+                    }
+
+                    if(computerChoice=== 'Paper'){
+                        result='It is a Tie ';
+                        Ties++
+                    }
+                    else if(computerChoice=== 'scissors'){
+                        result='You Loose';
+                        Loose++;
+                    }
+                    else if(computerChoice=== 'Rock'){
+                        result='YOU WIN !';
+                        Wins++;
+                    }
+
+                    thescorecard();
+                    alert(`You chose Paper .The computer chose ${computerChoice}.${result} `)
+                ">
+
+                    Paper
+
+                </button>
+
+
+                <button onclick="
+
+                    let computerNumber = Math.random();
+                    let computerChoice = '';
+                    let result ='';
+                
+
+                    if (computerNumber >= 0 &&  computerNumber < 1/3 ) {
+
+                        computerChoice='Rock';
+
+                    }
+                    else if (computerNumber >= 1/3 &&  computerNumber < 2/3 ) {
+
+                        computerChoice='Paper';
+
+                    }
+                    else if (computerNumber >= 2/3 &&  computerNumber < 1 ) {
+
+                        computerChoice='scissors';
+
+                    }
+
+                    if(computerChoice=== 'Rock'){
+                        result='It is a Tie ';
+                        Ties++
+                    }
+                    else if(computerChoice=== 'Paper'){
+                        result='You Loose';
+                        Loose++;
+                    }
+                    else if(computerChoice=== 'scissors'){
+                        result='YOU WIN !';
+                        Wins++;
+                    }
+
+                    thescorecard();
+                    alert(`You chose Rock .The computer chose ${computerChoice}.${result} `)
+                ">
+
+                    scissors 
+
+                </button>
+
+                <p>
+
+                    THE SCORE BOARD 
+
+                </p>
+
+                <p id="Score-wins">
+                    WINS:0
+                </p>
+
+                <p id="Score-loss">
+                    Losses:0
+                </p>
+
+                <p id="Score-ties">
+                    Ties:0
+                </p>
+
+
+
+
+
+                <script>
+
+                    function thescorecard(){
+
+                    document.getElementById('Score-wins').innerText=`WINS:${Wins}`;
+                    document.getElementById('Score-loss').innerText=`Losses:${Loose}`;
+                    document.getElementById('Score-ties').innerText=`Ties:${Ties}`;
+
+                    }
+                    
+                    let Wins = 0;
+                    let Ties=0;
+                    let Loose=0;
+
+                </script>
+            </body>
+        </html>
